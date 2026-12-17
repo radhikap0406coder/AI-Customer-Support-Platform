@@ -1,5 +1,5 @@
 
-// ===== AUTHENTICATION =====
+//  AUTHENTICATION
 
 const API_URL = "http://127.0.0.1:8000";
 const adminToken = sessionStorage.getItem("adminToken");
@@ -36,8 +36,7 @@ if (refreshBtn && refreshBtn.parentElement) {
     refreshBtn.parentElement.appendChild(logoutBtn);
 }
 
-
-// ===== AUTHORIZED API REQUEST =====
+//  AUTHORIZED API REQUEST 
 
 async function authorizedFetch(url, options = {}) {
 
@@ -67,7 +66,7 @@ async function authorizedFetch(url, options = {}) {
 }
 
 
-// ===== DASHBOARD ELEMENTS =====
+//  DASHBOARD ELEMENTS 
 
 const ticketsContainer = document.getElementById("ticketsContainer");
 
@@ -80,7 +79,7 @@ let allTickets = [];
 let sentimentChart = null;
 
 
-// ===== FETCH TICKETS =====
+// FETCH TICKETS
 
 async function loadTickets() {
 
@@ -121,7 +120,7 @@ async function loadTickets() {
 }
 
 
-// ===== UPDATE DASHBOARD STATISTICS =====
+//  UPDATE DASHBOARD STATISTICS 
 
 function updateStats() {
 
@@ -157,7 +156,7 @@ function updateStats() {
 }
 
 
-// ===== POPULATE DEPARTMENTS =====
+//  POPULATE DEPARTMENTS 
 
 function populateDepartments() {
 
@@ -191,7 +190,7 @@ function populateDepartments() {
 }
 
 
-// ===== DISPLAY TICKETS =====
+// DISPLAY TICKETS
 
 function displayTickets(tickets) {
 
@@ -305,7 +304,7 @@ function displayTickets(tickets) {
 }
 
 
-// ===== ESCAPE CUSTOMER TEXT =====
+//ESCAPE CUSTOMER TEXT
 
 function escapeHTML(value) {
 
@@ -320,7 +319,7 @@ function escapeHTML(value) {
 }
 
 
-// ===== SEARCH AND FILTER =====
+// SEARCH AND FILTER 
 
 function filterTickets() {
 
@@ -353,7 +352,7 @@ function filterTickets() {
 }
 
 
-// ===== UPDATE TICKET STATUS =====
+//  UPDATE TICKET STATUS 
 
 async function updateTicketStatus(ticketId, newStatus, selectElement) {
 
@@ -403,7 +402,7 @@ async function updateTicketStatus(ticketId, newStatus, selectElement) {
 }
 
 
-// ===== STATUS SELECT EVENT =====
+// STATUS SELECT EVENT 
 
 ticketsContainer.addEventListener("change", function(event) {
 
@@ -423,7 +422,7 @@ ticketsContainer.addEventListener("change", function(event) {
 });
 
 
-// ===== SENTIMENT CHART =====
+//  SENTIMENT CHART 
 
 function updateSentimentChart(positive, neutral, negative) {
 
@@ -494,7 +493,7 @@ function updateSentimentChart(positive, neutral, negative) {
 }
 
 
-// ===== EVENT LISTENERS =====
+// EVENT LISTENERS
 
 refreshBtn.addEventListener("click", loadTickets);
 
@@ -507,7 +506,7 @@ priorityFilter.addEventListener("change", filterTickets);
 statusFilter.addEventListener("change", filterTickets);
 
 
-// ===== INITIAL LOAD =====
+// INITIAL LOAD 
 
 if (adminToken) {
     loadTickets();

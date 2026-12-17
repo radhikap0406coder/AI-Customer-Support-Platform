@@ -77,9 +77,7 @@ tickets_collection = db["tickets"]
 customers_collection = db["customers"]
 
 
-# =========================
 # REQUEST MODELS
-# =========================
 
 class TicketRequest(BaseModel):
     message: str
@@ -115,9 +113,7 @@ class CustomerLoginRequest(BaseModel):
     password: str
 
 
-# =========================
 # AUTHENTICATION
-# =========================
 
 def create_access_token(subject: str, role: str = "admin"):
 
@@ -252,9 +248,7 @@ def get_optional_customer(
         )
 
 
-# =========================
 # CUSTOMER TICKETS
-# =========================
 
 @app.get("/customer/my-tickets")
 def get_my_tickets(
@@ -274,9 +268,7 @@ def get_my_tickets(
     return tickets
 
 
-# =========================
 # ADMIN LOGIN
-# =========================
 
 @app.post("/admin/login")
 def admin_login(request: AdminLoginRequest):
@@ -305,9 +297,8 @@ def admin_login(request: AdminLoginRequest):
     }
 
 
-# =========================
+
 # CUSTOMER REGISTRATION
-# =========================
 
 @app.post("/customer/register")
 def register_customer(request: CustomerRegisterRequest):
@@ -338,9 +329,7 @@ def register_customer(request: CustomerRegisterRequest):
     }
 
 
-# =========================
 # CUSTOMER LOGIN
-# =========================
 
 @app.post("/customer/login")
 def customer_login(request: CustomerLoginRequest):
@@ -379,10 +368,7 @@ def customer_login(request: CustomerLoginRequest):
         }
     }
 
-
-# =========================
 # HOME
-# =========================
 
 @app.get("/")
 def home():
@@ -392,9 +378,7 @@ def home():
     }
 
 
-# =========================
 # SUPPORT MESSAGE VALIDATION
-# =========================
 
 def is_valid_support_message(message: str):
 
@@ -423,9 +407,7 @@ def is_valid_support_message(message: str):
     )
 
 
-# =========================
 # CREATE SUPPORT TICKET
-# =========================
 
 @app.post("/predict")
 def predict_ticket(
@@ -481,9 +463,7 @@ def predict_ticket(
     }
 
 
-# =========================
 # GET ALL TICKETS
-# =========================
 
 @app.get("/tickets")
 def get_tickets(admin: str = Depends(verify_admin)):
@@ -498,9 +478,7 @@ def get_tickets(admin: str = Depends(verify_admin)):
     return tickets
 
 
-# =========================
 # UPDATE TICKET STATUS
-# =========================
 
 @app.put("/tickets/{ticket_id}/status")
 def update_ticket_status(
@@ -527,9 +505,7 @@ def update_ticket_status(
     }
 
 
-# =========================
 # GET TICKET BY ID
-# =========================
 
 @app.get("/tickets/{ticket_id}")
 def get_ticket_by_id(ticket_id: str):
@@ -550,9 +526,7 @@ def get_ticket_by_id(ticket_id: str):
     return ticket
 
 
-# =========================
 # RESORA AI - RAG CHATBOT
-# =========================
 
 @app.post("/ask")
 def ask_resora(request: QuestionRequest):
