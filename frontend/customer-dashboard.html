@@ -1,0 +1,63 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Customer Dashboard | Resora AI</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="customer-dashboard">
+
+        <header class="customer-header">
+            <h2>Resora AI</h2>
+            <button id="logoutBtn">Logout</button>
+        </header>
+
+        <main class="customer-content">
+
+            <section class="welcome-section">
+                <h1>Welcome, <span id="customerName">Customer</span>!</h1>
+                <p>Manage and track all your support tickets here.</p>
+                <p id="customerEmail"></p>
+            </section>
+
+            <section class="customer-stats">
+                <div class="customer-stat-card">
+                    <h3>Total Tickets</h3>
+                    <p id="totalTickets">0</p>
+                </div>
+
+                <div class="customer-stat-card">
+                    <h3>Open Tickets</h3>
+                    <p id="openTickets">0</p>
+                </div>
+
+                <div class="customer-stat-card">
+                    <h3>Resolved Tickets</h3>
+                    <p id="resolvedTickets">0</p>
+                </div>
+            </section>
+
+            <section class="customer-tickets-section">
+                <h2>My Support Tickets</h2>
+
+                <div id="ticketsContainer">
+                    Loading your tickets...
+                </div>
+            </section>
+
+            <a href="index.html" class="back-home">
+                ← Back to Home
+            </a>
+
+        </main>
+
+    </div>
+
+    <script src="customer-dashboard.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,394 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Resora AI | Intelligent Customer Support</title>
+
+    <meta name="description"
+        content="Get intelligent customer support with Resora AI. Submit complaints, track tickets, and get instant assistance.">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <nav class="navbar">
+        <a href="#" class="logo">
+            Resora<span>AI</span>
+        </a>
+
+        <div class="nav-links">
+            <a href="#">Home</a>
+            <a href="#support">Submit Ticket</a>
+            <a href="#tracking">Track Ticket</a>
+            <a href="#ai-support">AI Assistant</a>
+            <a href="#about">About</a>
+        </div>
+
+        <div id="customerAuthLinks">
+    <a href="register.html">Register</a>
+    <a href="customer-login.html">Customer Login</a>
+</div>
+
+<div id="customerDashboardLink" style="display: none;">
+    <a href="customer-dashboard.html">My Dashboard</a>
+    <button id="customerLogoutBtn">Logout</button>
+</div>
+
+        <a href="#support" class="nav-button">Get Support →</a>
+    </nav>
+
+
+    <!-- HERO SECTION -->
+    <main>
+
+        <section class="hero">
+
+            <div class="hero-text">
+
+                <span class="tag">
+                    ✦ INTELLIGENT CUSTOMER SUPPORT PLATFORM
+                </span>
+
+                <h1>
+                    Support that<br>
+                    understands <span>you.</span>
+                </h1>
+
+                <p>
+                    Experience smarter customer support with Resora AI.
+                    Submit your complaints, track your requests, and
+                    get intelligent assistance whenever you need it.
+                </p>
+
+                <div class="hero-buttons">
+                    <a href="#support" class="primary-link">
+                        Get Support →
+                    </a>
+
+                    <a href="#ai-support" class="secondary-link">
+                        Chat with AI
+                    </a>
+                </div>
+
+                <div class="hero-features">
+                    <div>
+                        <span>✓</span> Smart ticket classification
+                    </div>
+
+                    <div>
+                        <span>✓</span> AI-powered assistance
+                    </div>
+
+                    <div>
+                        <span>✓</span> Easy ticket tracking
+                    </div>
+                </div>
+
+            </div>
+
+
+            <!-- COMPLAINT FORM -->
+            <div class="container" id="support">
+
+                <div class="form-icon">✉</div>
+
+                <span class="form-tag">CUSTOMER SUPPORT</span>
+
+                <h2>How can we help?</h2>
+
+                <p>
+                    Tell us about your issue. We'll create a support
+                    ticket for you.
+                </p>
+
+                <form id="ticketForm">
+
+                    <label for="message">Describe your issue</label>
+
+                    <textarea
+                        id="message"
+                        placeholder="For example: I received a damaged product..."
+                        required
+                    ></textarea>
+
+                    <button type="submit" id="submitBtn">
+                        Submit Complaint →
+                    </button>
+
+                </form>
+
+                <div id="result"></div>
+
+                <div class="form-note">
+                    🔒 Your complaint details are handled securely.
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- TRUST / FEATURES SECTION -->
+        <section class="features-section">
+
+            <div class="section-heading">
+                <span class="section-tag">WHY RESORA AI?</span>
+
+                <h2>Customer support, made smarter.</h2>
+
+                <p>
+                    Everything you need to get help without unnecessary
+                    complexity.
+                </p>
+            </div>
+
+            <div class="features-grid">
+
+                <div class="feature-card">
+                    <div class="feature-icon">✦</div>
+                    <h3>Intelligent Support</h3>
+                    <p>
+                        Get helpful responses from our AI-powered
+                        customer support assistant.
+                    </p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon">⌕</div>
+                    <h3>Smart Ticketing</h3>
+                    <p>
+                        Complaints are automatically categorized
+                        and assigned a priority.
+                    </p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon">↗</div>
+                    <h3>Track Progress</h3>
+                    <p>
+                        Check the latest status of your support
+                        request using your Ticket ID.
+                    </p>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- HOW IT WORKS -->
+        <section class="how-section" id="how-it-works">
+
+            <div class="section-heading">
+                <span class="section-tag">SIMPLE PROCESS</span>
+
+                <h2>Getting support is easy.</h2>
+
+                <p>Three simple steps to get your issue addressed.</p>
+            </div>
+
+            <div class="steps-grid">
+
+                <div class="step-card">
+                    <span class="step-number">01</span>
+                    <h3>Submit your issue</h3>
+                    <p>
+                        Describe your problem through our complaint form.
+                    </p>
+                </div>
+
+                <div class="step-card">
+                    <span class="step-number">02</span>
+                    <h3>Get a Ticket ID</h3>
+                    <p>
+                        Our system analyzes your complaint and creates
+                        a support ticket.
+                    </p>
+                </div>
+
+                <div class="step-card">
+                    <span class="step-number">03</span>
+                    <h3>Track your request</h3>
+                    <p>
+                        Use your Ticket ID to check the current status
+                        of your request.
+                    </p>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- TICKET TRACKING -->
+        <section class="tracking-section" id="tracking">
+
+            <div class="tracking-content">
+
+                <span class="section-tag">TICKET TRACKING</span>
+
+                <h2>Where is your request?</h2>
+
+                <p>
+                    Already submitted a complaint?
+                    Enter your Ticket ID to check its current status.
+                </p>
+
+                <div class="tracking-form">
+
+                    <input
+                        type="text"
+                        id="ticketIdInput"
+                        placeholder="Enter your Ticket ID"
+                    >
+
+                    <button type="button" id="trackBtn">
+                        Track Ticket →
+                    </button>
+
+                </div>
+
+                <div id="trackingResult"></div>
+
+            </div>
+
+        </section>
+
+
+        <!-- AI CHAT SECTION -->
+        <section class="ai-chat-section" id="ai-support">
+
+            <div class="chat-heading">
+
+                <span class="section-tag">RESORA AI ASSISTANT</span>
+
+                <h2>Need an instant answer?</h2>
+
+                <p>
+                    Chat with Resora AI for help with common
+                    customer support questions.
+                </p>
+
+            </div>
+
+            <div class="chat-container">
+
+                <div class="chat-topbar">
+                    <div class="chat-avatar">R</div>
+
+                    <div>
+                        <h3>Resora AI</h3>
+                        <span>Customer Support Assistant</span>
+                    </div>
+
+                    <div class="online-indicator">
+                        <span></span> Assistant
+                    </div>
+                </div>
+
+                <div class="chat-messages" id="chatMessages">
+
+                    <div class="bot-message">
+                        Hello! I'm Resora AI. Ask me anything about
+                        refunds, returns, shipping, or your account.
+                    </div>
+
+                </div>
+
+                <div class="chat-input-area">
+
+                    <input
+                        type="text"
+                        id="chatInput"
+                        placeholder="Type your question here..."
+                    >
+
+                    <button id="sendChatBtn" type="button">
+                        Send ↑
+                    </button>
+
+                </div>
+
+                <p class="chat-disclaimer">
+                    AI responses may not cover every account-specific issue.
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- ABOUT / CTA -->
+        <section class="about-section" id="about">
+
+            <div>
+                <span class="section-tag">ABOUT RESORA AI</span>
+
+                <h2>Making customer support more accessible.</h2>
+
+                <p>
+                    Resora AI brings intelligent ticket management,
+                    automated complaint classification, and AI-powered
+                    assistance together in one platform.
+                </p>
+            </div>
+
+            <a href="#support" class="about-button">
+                Get Started →
+            </a>
+
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+    <footer class="footer">
+
+        <div class="footer-main">
+
+            <div>
+                <div class="logo footer-logo">
+                    Resora<span>AI</span>
+                </div>
+
+                <p>
+                    Intelligent customer support,
+                    designed to make assistance simpler.
+                </p>
+            </div>
+
+            <div class="footer-links">
+                <h4>Explore</h4>
+                <a href="#">Home</a>
+                <a href="#support">Submit Ticket</a>
+                <a href="#tracking">Track Ticket</a>
+                <a href="#ai-support">AI Assistant</a>
+            </div>
+
+            <div class="footer-links">
+                <h4>Platform</h4>
+                <a href="#how-it-works">How it works</a>
+                <a href="#about">About us</a>
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+            <p>© 2026 Resora AI. All rights reserved.</p>
+            <p>Intelligent Customer Support Platform</p>
+        </div>
+
+    </footer>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>
+

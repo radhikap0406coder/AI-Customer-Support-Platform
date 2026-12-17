@@ -1,0 +1,7 @@
+
+ACCOUNT POLICY
+
+1. Customers can reset forgotten passwords using the registered email.
+2. Customers should never share their passwords or OTPs.
+3. Suspicious account activity should be reported immediately.
+4. Account access problems can be escalated to technical support.

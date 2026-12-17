@@ -1,0 +1,26 @@
+[
+    {
+        "source": "account_policy.txt",
+        "text": "ACCOUNT POLICY\n\n1. Customers can reset forgotten passwords using the registered email.\n2. Customers should never share their passwords or OTPs.\n3. Suspicious account activity should be reported immediately.\n4. Account access problems can be escalated to technical support."
+    },
+    {
+        "source": "exchange_policy.txt",
+        "text": "EXCHANGE POLICY\n\n1. Customers can request an exchange within 10 days of delivery.\n2. Products must be unused and in their original packaging.\n3. Damaged or defective products may qualify for an exchange.\n4. Customers must provide their order ID when requesting an exchange.\n5. Exchange requests are subject to product availability.\n6. Customers should contact support if they need an urgent exchange.\n7. Exchange approval is subject to verification by the support team."
+    },
+    {
+        "source": "exchange_policy.txt",
+        "text": "by the support team."
+    },
+    {
+        "source": "refund_policy.txt",
+        "text": "REFUND POLICY\n\n1. Refunds are initiated after the returned product passes inspection.\n2. Approved refunds are processed within 5-7 business days.\n3. Refunds are credited to the original payment method.\n4. Shipping charges may be non-refundable.\n5. Customers can contact support if a refund is delayed."
+    },
+    {
+        "source": "return_policy.txt",
+        "text": "RETURN POLICY\n\n1. Customers can request a return within 10 days of delivery.\n2. Products must be unused and in their original packaging.\n3. Damaged or defective products can be returned.\n4. Certain products may not be eligible for return.\n5. Customers must provide their order ID when requesting a return."
+    },
+    {
+        "source": "shipping_policy.txt",
+        "text": "SHIPPING POLICY\n\n1. Standard delivery generally takes 3-7 business days.\n2. Delivery timelines may vary depending on location.\n3. Customers receive tracking details after dispatch.\n4. Customers can contact support for delayed shipments."
+    }
+]

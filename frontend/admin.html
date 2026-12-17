@@ -1,0 +1,225 @@
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Resora AI | Admin Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="admin-page">
+
+    <div class="admin-layout">
+
+        <!-- SIDEBAR -->
+        <aside class="admin-sidebar">
+            <a href="index.html" class="logo">
+                Resora<span>AI</span>
+            </a>
+
+            <p class="sidebar-label">WORKSPACE</p>
+
+            <nav class="sidebar-nav">
+                <a href="#overview" class="active">▦ &nbsp; Overview</a>
+                <a href="#tickets">▤ &nbsp; All Tickets</a>
+                <a href="#analytics">◉ &nbsp; Analytics</a>
+            </nav>
+
+            <div class="sidebar-bottom">
+                <p>Customer Support Platform</p>
+                <a href="index.html">← Customer Website</a>
+            </div>
+        </aside>
+
+
+        <!-- MAIN CONTENT -->
+        <main class="admin-main">
+
+            <!-- TOP BAR -->
+            <header class="admin-topbar">
+                <div>
+                    <span class="admin-breadcrumb">Workspace / Overview</span>
+                    <h2>Support Dashboard</h2>
+                </div>
+
+                <button id="refreshBtn" type="button" class="refresh-button">
+                    ↻ Refresh Tickets
+                </button>
+            </header>
+
+
+            <!-- OVERVIEW -->
+            <section id="overview" class="admin-overview">
+
+                <div class="admin-welcome">
+                    <div>
+                        <span class="section-tag">ADMINISTRATION</span>
+                        <h1>Welcome to your dashboard.</h1>
+                        <p>Monitor customer requests and manage support operations.</p>
+                    </div>
+                </div>
+
+
+                <!-- TICKET STATISTICS -->
+                <div class="dashboard-stats">
+
+                    <div class="stat-card">
+                        <div class="stat-card-top">
+                            <p>Total Tickets</p>
+                            <span class="stat-icon">▤</span>
+                        </div>
+                        <h2 id="totalTickets">0</h2>
+                        <span class="stat-caption">All customer requests</span>
+                    </div>
+
+                    <div class="stat-card">
+                        <div class="stat-card-top">
+                            <p>Open Tickets</p>
+                            <span class="stat-icon">◷</span>
+                        </div>
+                        <h2 id="openTickets">0</h2>
+                        <span class="stat-caption">Awaiting attention</span>
+                    </div>
+
+                    <div class="stat-card">
+                        <div class="stat-card-top">
+                            <p>In Progress</p>
+                            <span class="stat-icon">↻</span>
+                        </div>
+                        <h2 id="progressTickets">0</h2>
+                        <span class="stat-caption">Currently being handled</span>
+                    </div>
+
+                    <div class="stat-card">
+                        <div class="stat-card-top">
+                            <p>Resolved</p>
+                            <span class="stat-icon">✓</span>
+                        </div>
+                        <h2 id="resolvedTickets">0</h2>
+                        <span class="stat-caption">Successfully resolved</span>
+                    </div>
+
+                </div>
+
+            </section>
+
+
+            <!-- TICKET MANAGEMENT -->
+            <section class="tickets-section admin-tickets" id="tickets">
+
+                <div class="admin-section-heading">
+                    <div>
+                        <span class="section-tag">CUSTOMER REQUESTS</span>
+                        <h2>All Support Tickets</h2>
+                        <p>Search, review, and manage customer complaints.</p>
+                    </div>
+                </div>
+
+
+                <div class="ticket-controls">
+
+                    <input
+                        type="text"
+                        id="searchInput"
+                        placeholder="Search ticket ID or complaint..."
+                    >
+
+                    <select id="departmentFilter">
+                        <option value="">All Departments</option>
+                    </select>
+
+                    <select id="priorityFilter">
+                        <option value="">All Priorities</option>
+                        <option value="high">High</option>
+                        <option value="medium">Medium</option>
+                        <option value="low">Low</option>
+                    </select>
+
+                    <select id="statusFilter">
+                        <option value="">All Statuses</option>
+                        <option value="Open">Open</option>
+                        <option value="In Progress">In Progress</option>
+                        <option value="Resolved">Resolved</option>
+                        <option value="Closed">Closed</option>
+                    </select>
+
+                </div>
+
+
+                <div id="ticketsContainer">
+                    Loading tickets...
+                </div>
+
+            </section>
+
+
+            <!-- SENTIMENT ANALYTICS -->
+            <section class="analytics-section" id="analytics">
+
+                <div class="admin-section-heading">
+                    <div>
+                        <span class="section-tag">CUSTOMER EXPERIENCE</span>
+                        <h2>Sentiment Analytics</h2>
+                        <p>Understand the sentiment detected in customer complaints.</p>
+                    </div>
+                </div>
+
+
+                <div class="analytics-grid">
+
+                    <div class="sentiment-card">
+                        <div class="sentiment-heading">
+                            <span class="sentiment-dot positive-dot"></span>
+                            Positive Sentiment
+                        </div>
+                        <h2 id="positiveTickets">0</h2>
+                    </div>
+
+                    <div class="sentiment-card">
+                        <div class="sentiment-heading">
+                            <span class="sentiment-dot neutral-dot"></span>
+                            Neutral Sentiment
+                        </div>
+                        <h2 id="neutralTickets">0</h2>
+                    </div>
+
+                    <div class="sentiment-card">
+                        <div class="sentiment-heading">
+                            <span class="sentiment-dot negative-dot"></span>
+                            Negative Sentiment
+                        </div>
+                        <h2 id="negativeTickets">0</h2>
+                    </div>
+
+                </div>
+
+
+                <div class="chart-section">
+                    <div>
+                        <h3>Customer Sentiment Overview</h3>
+                        <p>Distribution across analyzed tickets.</p>
+                    </div>
+
+                    <div class="chart-container">
+                        <canvas id="sentimentChart"></canvas>
+                    </div>
+                </div>
+
+            </section>
+
+
+            <footer class="admin-footer">
+                © 2026 Resora AI · Intelligent Customer Support
+            </footer>
+
+        </main>
+
+    </div>
+
+
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="admin.js"></script>
+
+</body>
+</html>

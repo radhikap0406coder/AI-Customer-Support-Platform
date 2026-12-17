@@ -1,0 +1,25 @@
+
+# Backend
+fastapi
+uvicorn[standard]
+pymongo
+python-dotenv
+pydantic[email]
+PyJWT
+pwdlib[argon2]
+
+# Machine Learning
+numpy
+scikit-learn
+joblib
+nltk
+
+# RAG and Generative AI
+langchain
+langchain-core
+langchain-community
+langchain-google-genai
+langchain-huggingface
+langchain-text-splitters
+faiss-cpu
+sentence-transformers

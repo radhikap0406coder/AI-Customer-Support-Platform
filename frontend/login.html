@@ -1,0 +1,55 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Login | Resora AI</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="login-page">
+
+    <div class="login-container">
+        <div class="login-card">
+
+            <div class="login-logo">R</div>
+
+            <h1>Welcome Back</h1>
+            <p class="login-subtitle">Sign in to your Resora AI admin account</p>
+
+            <form id="loginForm">
+
+                <label for="username">Admin Username</label>
+                <input
+                    type="text"
+                    id="username"
+                    placeholder="Enter username"
+                    required
+                >
+
+                <label for="password">Password</label>
+                <input
+                    type="password"
+                    id="password"
+                    placeholder="Enter password"
+                    required
+                >
+
+                <p id="loginError" class="login-error"></p>
+
+                <button type="submit" id="loginBtn">
+                    Sign In
+                </button>
+
+            </form>
+
+            <a href="index.html" class="back-link">
+                ← Back to Customer Website
+            </a>
+
+        </div>
+    </div>
+
+    <script src="login.js"></script>
+</body>
+</html>

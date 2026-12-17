@@ -1,0 +1,59 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Customer Registration | Resora AI</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="auth-container">
+        <div class="auth-card">
+            <h1>Resora AI</h1>
+            <h2>Create Account</h2>
+            <p>Register to manage and track your support tickets.</p>
+
+            <form id="registerForm">
+                <input
+                    type="text"
+                    id="name"
+                    placeholder="Full Name"
+                    required
+                >
+
+                <input
+                    type="email"
+                    id="email"
+                    placeholder="Email Address"
+                    required
+                >
+
+                <input
+                    type="password"
+                    id="password"
+                    placeholder="Password (minimum 8 characters)"
+                    minlength="8"
+                    required
+                >
+
+                <button type="submit" id="registerBtn">
+                    Create Account
+                </button>
+            </form>
+
+            <p id="registerMessage"></p>
+
+            <p>
+                Already have an account?
+                <a href="customer-login.html">Login</a>
+            </p>
+
+            <a href="index.html">Back to Home</a>
+        </div>
+    </div>
+
+    <script src="register.js"></script>
+</body>
+</html>
